@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms and Conditions — Routine: Diary App</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f9f9f9;
+            color: #1a1a1a;
+            font-size: 15px;
+            line-height: 1.75;
+        }
+
+        /* ── Header ── */
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid #e5e5e5;
+            padding: 36px 24px 32px;
+        }
+
+        .header-inner {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .app-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        .app-icon {
+            width: 36px;
+            height: 36px;
+            background: #1a1a1a;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .app-icon svg {
+            width: 20px;
+            height: 20px;
+            fill: #fff;
+        }
+
+        .app-name {
+            font-family: 'Lora', serif;
+            font-size: 15px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        h1 {
+            font-family: 'Lora', serif;
+            font-size: clamp(26px, 5vw, 38px);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+
+        .meta {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 4px;
+        }
+
+        .effective-badge {
+            display: inline-block;
+            margin-top: 14px;
+            background: #f0f0f0;
+            color: #555;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 4px;
+            border: 1px solid #e0e0e0;
+        }
+
+        /* ── Layout ── */
+        .layout {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 80px;
+        }
+
+        /* ── TOC ── */
+        .toc {
+            background: #fff;
+            border: 1px solid #e5e5e5;
+            border-radius: 8px;
+            padding: 24px 28px;
+            margin-bottom: 48px;
+        }
+
+        .toc-title {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #aaa;
+            margin-bottom: 14px;
+        }
+
+        .toc ol {
+            list-style: none;
+            padding: 0;
+            columns: 2;
+            column-gap: 32px;
+        }
+
+        .toc li {
+            margin-bottom: 8px;
+            break-inside: avoid;
+        }
+
+        .toc a {
+            font-size: 13px;
+            color: #333;
+            text-decoration: none;
+            display: flex;
+            gap: 8px;
+        }
+
+        .toc a:hover {
+            color: #000;
+            text-decoration: underline;
+        }
+
+        .toc-num {
+            color: #bbb;
+            font-size: 12px;
+            font-weight: 600;
+            min-width: 20px;
+        }
+
+        @media (max-width: 500px) {
+            .toc ol {
+                columns: 1;
+            }
+        }
+
+        /* ── Sections ── */
+        .section {
+            margin-bottom: 52px;
+            scroll-margin-top: 24px;
+        }
+
+        .section-num {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #bbb;
+            margin-bottom: 6px;
+        }
+
+        h2 {
+            font-family: 'Lora', serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: #1a1a1a;
+            letter-spacing: -0.01em;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        p {
+            color: #444;
+            font-size: 14px;
+            margin-bottom: 14px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul,
+        ol {
+            color: #444;
+            font-size: 14px;
+            padding-left: 20px;
+            margin-bottom: 14px;
+        }
+
+        li {
+            margin-bottom: 7px;
+            line-height: 1.7;
+        }
+
+        strong {
+            color: #1a1a1a;
+        }
+
+        /* ── Highlight box ── */
+        .note {
+            background: #fafafa;
+            border: 1px solid #e5e5e5;
+            border-left: 3px solid #1a1a1a;
+            padding: 16px 20px;
+            border-radius: 0 6px 6px 0;
+            margin: 18px 0;
+        }
+
+        .note p {
+            font-size: 13px;
+            color: #555;
+            margin: 0;
+        }
+
+        .note strong {
+            color: #1a1a1a;
+        }
+
+        /* ── Warning box ── */
+        .warn {
+            background: #fffbf0;
+            border: 1px solid #f0e0a0;
+            border-left: 3px solid #c8960a;
+            padding: 16px 20px;
+            border-radius: 0 6px 6px 0;
+            margin: 18px 0;
+        }
+
+        .warn p {
+            font-size: 13px;
+            color: #7a5c00;
+            margin: 0;
+        }
+
+        .warn strong {
+            color: #7a5c00;
+        }
+
+        /* ── Definition table ── */
+        .def-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+        }
+
+        .def-table td {
+            padding: 12px 14px;
+            border-bottom: 1px solid #ebebeb;
+            font-size: 13px;
+            color: #444;
+            vertical-align: top;
+            line-height: 1.65;
+        }
+
+        .def-table td:first-child {
+            font-weight: 600;
+            color: #1a1a1a;
+            white-space: nowrap;
+            width: 160px;
+            padding-right: 20px;
+        }
+
+        .def-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* ── Footer ── */
+        footer {
+            border-top: 1px solid #e5e5e5;
+            background: #fff;
+            padding: 28px 24px;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 12px;
+            color: #aaa;
+            margin: 0;
+        }
+
+        footer a {
+            color: #666;
+            text-decoration: underline;
+        }
+
+        footer a:hover {
+            color: #000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="app-row">
+                <div class="app-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H6zm0 2h12v16H6V4zm2 3v2h8V7H8zm0 4v2h8v-2H8zm0 4v2h5v-2H8z" />
+                    </svg>
+                </div>
+                <span class="app-name">Routine: Diary App</span>
+            </div>
+            <h1>Terms and Conditions</h1>
+            <div class="meta">Routine: Diary App &nbsp;·&nbsp; Developed by Amal Jose</div>
+            <div class="meta">Version 1.0 &nbsp;·&nbsp; Effective Date: June 28, 2026</div>
+            <span class="effective-badge">Legally Binding Agreement</span>
+        </div>
+    </header>
+
+    <div class="layout">
+
+        <!-- Intro paragraph -->
+        <p style="margin-bottom: 36px; font-size: 14px; color: #555; line-height: 1.8;">
+            Please read these Terms and Conditions ("Terms") carefully before downloading, installing, or using
+            <strong>Routine: Diary App</strong> ("the App"). By accessing or using the App, you agree to be bound by
+            these Terms. If you do not agree with any part of these Terms, you must not use the App.
+        </p>
+
+        <!-- TOC -->
+        <div class="toc">
+            <div class="toc-title">Contents</div>
+            <ol>
+                <li><a href="#s1"><span class="toc-num">01</span> Introduction and Definitions</a></li>
+                <li><a href="#s2"><span class="toc-num">02</span> Eligibility</a></li>
+                <li><a href="#s3"><span class="toc-num">03</span> Acceptable Use</a></li>
+                <li><a href="#s4"><span class="toc-num">04</span> Intellectual Property</a></li>
+                <li><a href="#s5"><span class="toc-num">05</span> User-Generated Content</a></li>
+                <li><a href="#s6"><span class="toc-num">06</span> Data Storage and Backups</a></li>
+                <li><a href="#s7"><span class="toc-num">07</span> Subscription and Payment</a></li>
+                <li><a href="#s8"><span class="toc-num">08</span> Disclaimer of Warranties</a></li>
+                <li><a href="#s9"><span class="toc-num">09</span> Limitation of Liability</a></li>
+                <li><a href="#s10"><span class="toc-num">10</span> Modifications to the App or Terms</a></li>
+                <li><a href="#s11"><span class="toc-num">11</span> Termination</a></li>
+                <li><a href="#s12"><span class="toc-num">12</span> Governing Law and Jurisdiction</a></li>
+                <li><a href="#s13"><span class="toc-num">13</span> Contact Information</a></li>
+            </ol>
+        </div>
+
+        <!-- 1 -->
+        <div class="section" id="s1">
+            <div class="section-num">Section 01</div>
+            <h2>Introduction and Definitions</h2>
+            <p>These Terms constitute a legally binding agreement between you ("User," "you," or "your") and
+                <strong>Amal Jose</strong> ("Developer," "we," "us," or "our"), the individual developer of Routine:
+                Diary App.</p>
+            <p>The following definitions apply throughout these Terms:</p>
+            <table class="def-table">
+                <tr>
+                    <td>"App"</td>
+                    <td>The Routine: Diary App Android application and all its features, content, and updates.</td>
+                </tr>
+                <tr>
+                    <td>"User Content"</td>
+                    <td>Any text, images, stickers, or other content you create, upload, or store within the App.</td>
+                </tr>
+                <tr>
+                    <td>"Free Features"</td>
+                    <td>Core features available to all users at no cost, including diary writing, stickers, backgrounds,
+                        fonts, and the timeline view.</td>
+                </tr>
+                <tr>
+                    <td>"Premium Features"</td>
+                    <td>Optional features unlocked via a paid subscription, including custom themes and Google Drive
+                        backup and restore.</td>
+                </tr>
+                <tr>
+                    <td>"Subscription"</td>
+                    <td>A recurring paid plan (monthly, quarterly, or yearly) that grants access to Premium Features.
+                    </td>
+                </tr>
+                <tr>
+                    <td>"Google Drive Backup"</td>
+                    <td>An optional feature allowing users to back up diary data to their personal Google Drive account.
+                    </td>
+                </tr>
+                <tr>
+                    <td>"Device"</td>
+                    <td>The Android smartphone or tablet on which the App is installed and used.</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- 2 -->
+        <div class="section" id="s2">
+            <div class="section-num">Section 02</div>
+            <h2>Eligibility</h2>
+            <p>You must be at least <strong>13 years of age</strong> to use the App. By using the App, you represent and
+                warrant that you meet this minimum age requirement.</p>
+            <p>If you are under 18 years of age, you represent that you have obtained the consent of a parent or legal
+                guardian to use the App and to agree to these Terms on your behalf. Purchasing a Subscription requires a
+                valid payment method through Google Play and is subject to Google Play's age and payment requirements.
+            </p>
+        </div>
+
+        <!-- 3 -->
+        <div class="section" id="s3">
+            <div class="section-num">Section 03</div>
+            <h2>Acceptable Use and Prohibited Conduct</h2>
+            <p>You may use the App solely for lawful, personal, and non-commercial journaling and diary purposes. You
+                agree that you will not:</p>
+            <ul>
+                <li>Reverse engineer, decompile, disassemble, or attempt to derive the source code of the App or any
+                    part of it;</li>
+                <li>Copy, modify, adapt, translate, or create derivative works based on the App's code, design, or
+                    branding without express written permission from the Developer;</li>
+                <li>Use the App for any unlawful purpose, or in violation of any applicable local, state, national, or
+                    international law or regulation;</li>
+                <li>Attempt to gain unauthorised access to any portion of the App or its related systems;</li>
+                <li>Use the App to store, transmit, or distribute content that is defamatory, obscene, abusive, or
+                    otherwise objectionable;</li>
+                <li>Remove, alter, or obscure any proprietary notices, labels, or marks on the App;</li>
+                <li>Sell, sublicense, rent, or otherwise transfer access to the App or a Subscription to any third
+                    party;</li>
+                <li>Use automated scripts, bots, or other tools to access or interact with the App in any non-standard
+                    way.</li>
+            </ul>
+            <p>The Developer reserves the right to determine, at its sole discretion, whether conduct violates these
+                Terms.</p>
+        </div>
+
+        <!-- 4 -->
+        <div class="section" id="s4">
+            <div class="section-num">Section 04</div>
+            <h2>Intellectual Property Rights</h2>
+            <p>The App, including but not limited to its source code, design, graphics, user interface, branding, name
+                ("Routine"), logo, sticker packs, background images, fonts, and all other visual and functional
+                elements, is the exclusive intellectual property of <strong>Amal Jose</strong> and is protected by
+                applicable copyright, trademark, and other intellectual property laws of India and international
+                conventions.</p>
+            <p>Nothing in these Terms transfers any intellectual property rights to you. You are granted a limited,
+                non-exclusive, non-transferable, revocable license to install and use the App on your Device solely for
+                personal, non-commercial purposes in accordance with these Terms.</p>
+            <div class="note">
+                <p><strong>License scope:</strong> This license does not include the right to copy, modify, distribute,
+                    sell, or exploit any part of the App, nor does it grant you any rights in our trademarks or
+                    branding.</p>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="section" id="s5">
+            <div class="section-num">Section 05</div>
+            <h2>User-Generated Content</h2>
+            <p>You retain full ownership of all User Content you create within the App. Your diary entries, notes,
+                images, and other personal content belong entirely to you.</p>
+            <p>Because Routine is an <strong>offline-first application</strong>, your User Content is stored locally on
+                your Device and is never transmitted to or stored on any server controlled by the Developer. As a
+                result:</p>
+            <ul>
+                <li>The Developer does not access, view, read, or process your User Content at any time.</li>
+                <li>No license to host, display, reproduce, or use your User Content is required by or granted to the
+                    Developer, as we have no technical access to it.</li>
+                <li>If you choose to use the optional Google Drive Backup feature, your User Content is transmitted
+                    directly to your own Google Drive account. At that point, your content is subject to Google's Terms
+                    of Service and Privacy Policy. The Developer does not acquire any rights over that content.</li>
+            </ul>
+            <p>You are solely responsible for the content you store in the App and for ensuring it does not violate any
+                applicable law.</p>
+        </div>
+
+        <!-- 6 -->
+        <div class="section" id="s6">
+            <div class="section-num">Section 06</div>
+            <h2>Data Storage, Responsibility, and Backups</h2>
+            <p>Routine is an <strong>offline-first application</strong>. All diary entries, settings, downloaded sticker
+                packs, and background images are stored locally on your Device using a SQLite database. No data is
+                automatically synced to any external server by the Developer.</p>
+            <p><strong>You are solely responsible for maintaining and safeguarding your local data.</strong> The
+                Developer is not liable for any loss of data caused by:</p>
+            <ul>
+                <li>Uninstalling the App;</li>
+                <li>Clearing the App's storage through your Device settings;</li>
+                <li>Device loss, theft, damage, factory reset, or malfunction;</li>
+                <li>Operating system updates or failures;</li>
+                <li>Any other circumstance beyond the Developer's control.</li>
+            </ul>
+
+            <p style="margin-top: 18px;"><strong>Google Drive Backup (Optional — Premium Feature)</strong></p>
+            <p>Premium subscribers may optionally back up their diary data to their own personal Google Drive account.
+                By using this feature, you acknowledge and agree that:</p>
+            <ul>
+                <li>The backup feature is entirely opt-in and initiated manually by you;</li>
+                <li>Your backup files are stored in your own Google Drive and are governed by Google's Terms of Service
+                    and Privacy Policy;</li>
+                <li>The Developer has no access to, control over, or responsibility for the backup files once they are
+                    stored in your Google Drive;</li>
+                <li>You are responsible for managing, maintaining, and deleting your backup files within your Google
+                    Drive;</li>
+                <li>The Developer cannot recover your data if your Google Drive backup is deleted or your Google account
+                    is lost or suspended.</li>
+            </ul>
+            <div class="warn">
+                <p><strong>Important:</strong> We strongly recommend regularly backing up your diary using the Google
+                    Drive Backup feature (Premium) to protect against local data loss. The Developer cannot recover
+                    locally stored data under any circumstances.</p>
+            </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="section" id="s7">
+            <div class="section-num">Section 07</div>
+            <h2>Subscription and Payment Terms</h2>
+            <p>Routine offers an optional paid Subscription that unlocks Premium Features. The following terms govern
+                all Subscriptions:</p>
+
+            <p><strong>Billing and Payment</strong></p>
+            <ul>
+                <li>All Subscriptions are offered on a recurring basis (monthly, quarterly, or yearly) and are billed
+                    through <strong>Google Play Billing</strong>.</li>
+                <li>Payment is charged to your Google Play account at the time of purchase confirmation and at the start
+                    of each renewal period.</li>
+                <li>The Developer does not handle, store, or process your payment information directly. All billing is
+                    managed by Google.</li>
+                <li>Subscription prices are displayed in the App and on the Google Play Store listing and are subject to
+                    change with notice.</li>
+            </ul>
+
+            <p><strong>Renewal and Cancellation</strong></p>
+            <ul>
+                <li>Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current
+                    billing period.</li>
+                <li>You may cancel your Subscription at any time through your Google Play account settings under
+                    <em>Subscriptions</em>.</li>
+                <li>Upon cancellation, your Premium Features will remain active until the end of your current paid
+                    billing period, after which access to Premium Features will be revoked.</li>
+                <li>Cancelling a Subscription does not delete your diary data or local content.</li>
+            </ul>
+
+            <p><strong>Refunds</strong></p>
+            <ul>
+                <li>All purchases are processed by Google Play. Refund requests are subject to <a
+                        href="https://support.google.com/googleplay/answer/2479637" target="_blank"
+                        rel="noopener">Google Play's refund policy</a>.</li>
+                <li>The Developer does not independently offer refunds outside of Google Play's standard policy.</li>
+                <li>If you believe you are entitled to a refund, please contact Google Play Support directly.</li>
+            </ul>
+
+            <p><strong>Free Features</strong></p>
+            <p>All core features of the App — including unlimited diary entries, rich text writing, sticker packs,
+                backgrounds, multiple fonts, and the timeline view — remain free and are not affected by Subscription
+                status.</p>
+        </div>
+
+        <!-- 8 -->
+        <div class="section" id="s8">
+            <div class="section-num">Section 08</div>
+            <h2>Disclaimer of Warranties</h2>
+            <p>The App is provided to you <strong>"as is" and "as available"</strong> without warranties of any kind,
+                either express or implied, to the fullest extent permitted by applicable law.</p>
+            <p>The Developer expressly disclaims all warranties, including but not limited to:</p>
+            <ul>
+                <li>Implied warranties of merchantability, fitness for a particular purpose, and non-infringement;</li>
+                <li>Any warranty that the App will be uninterrupted, error-free, secure, or free of viruses or other
+                    harmful components;</li>
+                <li>Any warranty regarding the accuracy, reliability, or completeness of any content within the App;
+                </li>
+                <li>Any warranty that defects in the App will be corrected.</li>
+            </ul>
+            <p>You use the App entirely at your own risk. The Developer does not warrant that the App will meet your
+                specific requirements or expectations.</p>
+        </div>
+
+        <!-- 9 -->
+        <div class="section" id="s9">
+            <div class="section-num">Section 09</div>
+            <h2>Limitation of Liability</h2>
+            <p>To the maximum extent permitted by applicable law, the Developer shall not be liable for any indirect,
+                incidental, special, consequential, or punitive damages arising out of or related to your use of, or
+                inability to use, the App, including but not limited to:</p>
+            <ul>
+                <li>Loss of diary entries, personal data, or User Content;</li>
+                <li>Loss of profits, revenue, or business opportunities;</li>
+                <li>App errors, crashes, or interruptions in service;</li>
+                <li>Unauthorised access to or alteration of your data;</li>
+                <li>Loss or deletion of Google Drive backup files;</li>
+                <li>Any other matter relating to the App.</li>
+            </ul>
+            <p>This limitation applies regardless of the legal theory on which the claim is based, whether in contract,
+                tort (including negligence), strict liability, or otherwise, even if the Developer has been advised of
+                the possibility of such damages.</p>
+            <div class="note">
+                <p><strong>Note:</strong> Some jurisdictions do not allow the exclusion of certain warranties or
+                    limitation of liability for incidental or consequential damages. In such jurisdictions, the
+                    Developer's liability is limited to the greatest extent permitted by law.</p>
+            </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="section" id="s10">
+            <div class="section-num">Section 10</div>
+            <h2>Modifications to the App or Terms</h2>
+
+            <p><strong>Changes to the App</strong></p>
+            <p>The Developer reserves the right, at any time and without prior notice, to modify, update, suspend, or
+                discontinue any aspect of the App, including features, content, or availability. The Developer shall not
+                be liable to you or any third party for any modification, suspension, or discontinuation of the App.</p>
+
+            <p><strong>Changes to These Terms</strong></p>
+            <p>The Developer reserves the right to update or revise these Terms at any time. When changes are made, the
+                revised Terms will be posted with an updated effective date. <strong>Your continued use of the App after
+                    the revised Terms have been posted constitutes your acceptance of the updated Terms.</strong></p>
+            <p>For material changes, the Developer will make reasonable efforts to notify users through an in-app notice
+                or on the App's store listing page. It is your responsibility to review these Terms periodically.</p>
+        </div>
+
+        <!-- 11 -->
+        <div class="section" id="s11">
+            <div class="section-num">Section 11</div>
+            <h2>Termination</h2>
+            <p>These Terms remain in effect for as long as you use the App. Either party may terminate this agreement at
+                any time.</p>
+            <p><strong>Termination by you:</strong> You may terminate these Terms at any time by uninstalling and
+                ceasing all use of the App. If you have an active Subscription, you must cancel it separately through
+                your Google Play account to stop future charges.</p>
+            <p><strong>Termination by the Developer:</strong> The Developer reserves the right to restrict, suspend, or
+                terminate your access to the App, at its sole discretion and without prior notice, if you:</p>
+            <ul>
+                <li>Violate any provision of these Terms;</li>
+                <li>Use the App in a manner that could cause harm, legal liability, or reputational damage to the
+                    Developer or others;</li>
+                <li>Engage in any fraudulent, abusive, or unlawful activity in connection with the App.</li>
+            </ul>
+            <p>Upon termination, the license granted to you under these Terms will immediately cease. Locally stored
+                data on your Device will not be automatically deleted upon termination — you may delete it manually at
+                your discretion.</p>
+        </div>
+
+        <!-- 12 -->
+        <div class="section" id="s12">
+            <div class="section-num">Section 12</div>
+            <h2>Governing Law and Jurisdiction</h2>
+            <p>These Terms and any dispute or claim arising out of or in connection with them (including non-contractual
+                disputes or claims) shall be governed by and construed in accordance with the laws of the
+                <strong>Republic of India</strong>, without regard to its conflict of law principles.</p>
+            <p>Any disputes arising under or in connection with these Terms shall be subject to the exclusive
+                jurisdiction of the competent courts of <strong>Kerala, India</strong>.</p>
+            <p>If any provision of these Terms is found to be unenforceable or invalid under applicable law, such
+                provision will be modified to the minimum extent necessary to make it enforceable, and the remaining
+                provisions of these Terms will remain in full force and effect.</p>
+        </div>
+
+        <!-- 13 -->
+        <div class="section" id="s13">
+            <div class="section-num">Section 13</div>
+            <h2>Contact Information</h2>
+            <p>If you have any questions, concerns, or legal enquiries relating to these Terms and Conditions, please
+                contact the Developer directly:</p>
+            <table class="def-table" style="margin-top: 10px;">
+                <tr>
+                    <td>Developer</td>
+                    <td>Amal Jose</td>
+                </tr>
+                <tr>
+                    <td>App Name</td>
+                    <td>Routine: Diary App</td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td><a href="mailto:amaljosevofficial@gmail.com">amaljosevofficial@gmail.com</a></td>
+                </tr>
+                <tr>
+                    <td>Country</td>
+                    <td>India</td>
+                </tr>
+                <tr>
+                    <td>Response Time</td>
+                    <td>We aim to respond to all enquiries within 2 business days.</td>
+                </tr>
+            </table>
+
+            <div class="note" style="margin-top: 24px;">
+                <p><strong>Legal disclaimer:</strong> These Terms and Conditions have been prepared for general
+                    informational and contractual purposes. For compliance with specific regional laws (e.g. EU consumer
+                    protection, CCPA), consider consulting a qualified legal professional.</p>
+            </div>
+        </div>
+
+    </div><!-- /layout -->
+
+    <footer>
+        <p>© 2026 Routine: Diary App &nbsp;·&nbsp; Developed by Amal Jose &nbsp;·&nbsp; All rights reserved.</p>
+        <p style="margin-top: 6px;">Effective June 28, 2026 · Governed by the laws of India</p>
+        <p style="margin-top: 10px;">
+            <a href="mailto:amaljosevofficial@gmail.com">Contact</a>
+            &nbsp;·&nbsp;
+            <a href="https://amaljosev.github.io/Routine-privacy-policy/" target="_blank" rel="noopener">Privacy
+                Policy</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
